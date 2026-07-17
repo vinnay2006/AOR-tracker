@@ -50,6 +50,9 @@ describe("resolveApprovalEstimate", () => {
       weekly_delta: 0,
       last_updated: "2026-05-01",
       stream_medians: [],
+      per_milestone_n: {},
+dist: [],
+pulseWeekly: [],
     }, pace);
 
     assert.equal(est.windowLabel, "Sep 2026");
